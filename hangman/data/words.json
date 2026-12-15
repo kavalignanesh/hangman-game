@@ -1,0 +1,23 @@
+
+{
+  "animals": {
+    "easy": ["bear", "lion", "tiger", "zebra", "deer"],
+    "medium": ["monkey", "rabbit", "turtle", "donkey", "falcon"],
+    "hard": ["elephant", "crocodile", "kangaroo", "butterfly", "rhinoceros"]
+  },
+  "technology": {
+    "easy": ["code", "data", "disk", "robot", "mouse"],
+    "medium": ["python", "laptop", "server", "browser", "camera"],
+    "hard": ["algorithm", "database", "encryption", "programming", "technology"]
+  },
+  "food": {
+    "easy": ["cake", "rice", "mango", "pizza", "lemon"],
+    "medium": ["banana", "burger", "cheese", "cookie", "potato"],
+    "hard": ["chocolate", "blueberry", "pineapple", "strawberry", "watermelon"]
+  },
+  "nature": {
+    "easy": ["cloud", "earth", "grass", "ocean", "river"],
+    "medium": ["forest", "desert", "flower", "garden", "planet"],
+    "hard": ["avalanche", "earthquake", "hurricane", "rainforest", "lightning"]
+  }
+}
