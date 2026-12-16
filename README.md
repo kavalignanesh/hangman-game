@@ -3,7 +3,7 @@
 
 A Python-based Hangman game built from scratch, featuring a modern graphical interface, multiple word categories, difficulty levels, and persistent player statistics.
 
-[![Hangman Game Tests](https://github.com/kavalignanignanesh/hangman-game/actions/workflows/tests.yml/badge.svg)](https://github.com/kavalignanignanesh/hangman-game/actions/workflows/tests.yml)
+[![Hangman Game Tests](https://github.com/kavalignanesh/hangman-game/actions/workflows/tests.yml/badge.svg)](https://github.com/kavalignanesh/hangman-game/actions/workflows/tests.yml)
 
 ## Screenshots
 
@@ -97,7 +97,7 @@ hangman-game/
 Clone the repository:
 
 ```bash
-git clone https://github.com/kavalignanignanesh/hangman-game.git
+git clone https://github.com/kavalignanesh/hangman-game.git
 ```
 
 Navigate to the project directory:
@@ -154,7 +154,7 @@ Statistics are stored locally in JSON format.
 
 A standalone Windows version is available.
 
-**[Download Hangman Game v1.0.0](https://github.com/kavalignanignanesh/hangman-game/releases/tag/v1.0.0)**
+**[Download Hangman Game v1.0.0](https://github.com/kavalignanesh/hangman-game/releases/tag/v1.0.0)**
 
 Download `HangmanGame-Windows.zip`, extract the folder, and launch `HangmanGame.exe`.
 
