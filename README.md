@@ -1,7 +1,23 @@
 
 # Hangman Game
 
-A Python-based Hangman game built from scratch, featuring a graphical user interface, word categories, difficulty levels, and player statistics.
+A Python-based Hangman game built from scratch, featuring a modern graphical interface, multiple word categories, difficulty levels, and persistent player statistics.
+
+[![Hangman Game Tests](https://github.com/kavalignanignanesh/hangman-game/actions/workflows/tests.yml/badge.svg)](https://github.com/kavalignanignanesh/hangman-game/actions/workflows/tests.yml)
+
+## Screenshots
+
+### Home Screen
+![Hangman Home Screen](screenshots/home.png)
+
+### Gameplay
+![Hangman Gameplay](screenshots/gameplay.png)
+
+### Winning Screen
+![Hangman Winning Screen](screenshots/win.png)
+
+### Player Statistics
+![Player Statistics](screenshots/statistics.png)
 
 ## Features
 
@@ -16,6 +32,7 @@ A Python-based Hangman game built from scratch, featuring a graphical user inter
 - Player statistics tracking.
 - Persistent statistics stored using JSON.
 - Automated unit tests.
+- Windows executable release.
 
 ## Technologies Used
 
@@ -23,6 +40,9 @@ A Python-based Hangman game built from scratch, featuring a graphical user inter
 - Tkinter
 - JSON
 - unittest
+- Git and GitHub
+- GitHub Actions
+- PyInstaller
 
 ## Project Structure
 
@@ -46,10 +66,20 @@ hangman-game/
 │   └── gui/
 │       └── app.py
 │
+├── screenshots/
+│   ├── home.png
+│   ├── gameplay.png
+│   ├── win.png
+│   └── statistics.png
+│
 ├── tests/
 │   ├── test_game_engine.py
 │   ├── test_stats_manager.py
 │   └── test_word_selector.py
+│
+├── .github/
+│   └── workflows/
+│       └── tests.yml
 │
 ├── .gitignore
 └── README.md
@@ -67,7 +97,7 @@ hangman-game/
 Clone the repository:
 
 ```bash
-git clone <your-github-repository-url>
+git clone https://github.com/kavalignanignanesh/hangman-game.git
 ```
 
 Navigate to the project directory:
@@ -98,11 +128,13 @@ Run the complete automated test suite:
 python -m unittest discover -s tests -v
 ```
 
-The project currently includes 33 automated tests covering:
+The project includes 33 automated tests covering:
 
 - Game engine
 - Statistics manager
 - Word selector
+
+GitHub Actions automatically runs the tests when changes are pushed to the main branch or a pull request is created.
 
 ## Player Statistics
 
@@ -118,13 +150,21 @@ The game tracks:
 
 Statistics are stored locally in JSON format.
 
+## Windows Release
+
+A standalone Windows version is available.
+
+**[Download Hangman Game v1.0.0](https://github.com/kavalignanignanesh/hangman-game/releases/tag/v1.0.0)**
+
+Download `HangmanGame-Windows.zip`, extract the folder, and launch `HangmanGame.exe`.
+
 ## Future Improvements
 
 - Sound effects and background music.
 - Additional word categories.
 - Custom word lists.
 - Difficulty-based scoring.
-- Standalone executable packaging.
+- Additional gameplay enhancements.
 
 ## License
 
