@@ -1,11 +1,6 @@
+"""Launch the graphical Hangman game."""
 
-def main():
-    print("=" * 40)
-    print("         HANGMAN GAME")
-    print("=" * 40)
-    print("Welcome to Hangman!")
-    print("Your game is being built from scratch.")
-    print("=" * 40)
+from hangman.gui.app import main
 
 
 if __name__ == "__main__":

@@ -108,7 +108,13 @@ cd hangman-game
 
 ### Run the Game
 
-To launch the graphical version:
+From the project folder, use the short launcher for the graphical version:
+
+```bash
+python main.py
+```
+
+The equivalent module command is:
 
 ```bash
 python -m hangman.gui.app
