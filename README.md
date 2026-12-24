@@ -90,7 +90,7 @@ hangman-game/
 ### Prerequisites
 
 - Python 3.10 or later.
-- Tkinter support.
+- Tkinter support. On Windows, install Python with Tcl/Tk enabled. On Debian or Ubuntu, install the system Tkinter package with `sudo apt install python3-tk`.
 
 ### Installation
 
