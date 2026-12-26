@@ -1,6 +1,10 @@
 
 class HangmanGame:
     def __init__(self, word, max_attempts=6):
+        if not isinstance(word, str) or not word.isalpha():
+            raise ValueError("word must contain only letters")
+        if isinstance(max_attempts, bool) or not isinstance(max_attempts, int) or max_attempts < 1:
+            raise ValueError("max_attempts must be a positive integer")
         self.word = word.lower()
         self.max_attempts = max_attempts
         self.remaining_attempts = max_attempts
