@@ -9,6 +9,14 @@ class TestHangmanGame(unittest.TestCase):
     def setUp(self):
         self.game = HangmanGame("python")
 
+    def test_rejects_invalid_game_configuration(self):
+        for word in ("", "two words", "word1", None):
+            with self.subTest(word=word), self.assertRaises(ValueError):
+                HangmanGame(word)
+        for attempts in (0, -1, 1.5, True):
+            with self.subTest(attempts=attempts), self.assertRaises(ValueError):
+                HangmanGame("python", max_attempts=attempts)
+
     def test_initial_game_state(self):
         self.assertEqual(self.game.word, "python")
         self.assertEqual(self.game.remaining_attempts, 6)
