@@ -11,6 +11,8 @@ class HangmanGame:
         self.guessed_letters = set()
 
     def guess(self, letter):
+        if not isinstance(letter, str):
+            return "invalid"
         letter = letter.lower()
 
         if len(letter) != 1 or not letter.isalpha():
