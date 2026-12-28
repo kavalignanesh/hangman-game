@@ -38,7 +38,10 @@ def get_random_word(difficulty, category="random"):
         raise ValueError("Invalid difficulty level.")
 
     if category == "random":
-        category = random.choice(get_categories())
+        eligible = [name for name, levels in words.items() if levels.get(difficulty)]
+        if not eligible:
+            raise ValueError("No words available for this difficulty.")
+        category = random.choice(eligible)
 
     if category not in words:
         raise ValueError("Invalid word category.")
